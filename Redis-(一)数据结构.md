@@ -2,7 +2,7 @@
 
 ## [MAC下安装Redis](http://www.jianshu.com/p/6b5eca8d908b)
 
-
+![](http://redisbook.readthedocs.io/en/latest/_images/graphviz-243b3a1747269b8e966a9bdd9db2129d983f2b23.svg)
 ## 一、Redis内部数据结构
 
 整个redis系统的底层数据支撑被设计为如下几种:
